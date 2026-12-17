@@ -1,29 +1,27 @@
 # Alain Rahal
 
-**Network, AIOps & Field Engineer · Full-Stack & Budgeting App Developer · Cryptography & Bitcoin Educator**  
-Brussels Metropolitan Area, Belgium · English & French  
+**Network, AIOps & Field Engineer · Full-Stack & Budgeting Software Developer · Cryptography, Blockchain & Bitcoin Educator**  
+Belgium · English & French · Work Phone: `+32 493 84 03 38`  
 [Website](https://alainrahal.github.io/) · [LinkedIn](https://www.linkedin.com/in/alain-rahal-it/) · [Projects](https://alainrahal.github.io/projects/) · [Technical Writing](https://alainrahal.github.io/articles/)
 
 ---
 
-### What I Build & Operate
+### Engineering & Research Focus
 
-- **Enterprise Network & Field Engineering (`99.9%` Uptime):** End-to-end Cisco & Aruba switch migrations, IEEE 802.1Q VLAN design, STP/RSTP optimization, LACP EtherChannel, L3 Inter-VLAN routing, and Access Point rollouts across distributed retail sites in Belgium.
-- **AIOps & Agentic AI (`-20%` MTTR):** Synthesizing unstructured field diagnostics into validated JSON/YAML for faster Root Cause Analysis (RCA), applying AI Canvas, the 70-20-10 AI Action Plan, Agentic AI guardrails, and EU AI Act governance principles.
-- **Full-Stack, Budgeting & Web App Migration Development:** Building web and desktop software in **TypeScript, React, Vite, Node.js, C# / .NET, Electron, Python, SQL/Oracle, and Google Apps Script**—including personal budgeting & ETF/crypto portfolio trackers, investment simulators, and web application migrations.
-- **Cryptography, Blockchain & Bitcoin:** Applied cryptographic verification (`SHA-256`, `HASH160`, `secp256k1`, `Base58Check`, Merkle trees), UTXO consensus mechanics, self-custody security hygiene, and real-time BTC market/telemetry tooling.
+- **Enterprise Network & Field Engineering (`99.9%` Uptime):** Cisco & Aruba L2/L3 switch migrations, IEEE 802.1Q VLAN architecture, STP/RSTP optimization, LACP EtherChannel, L3 Inter-VLAN routing, and multi-site infrastructure deployments across Belgium.
+- **AIOps & Agentic AI (`-20%` MTTR):** LLM-driven syslog sanitization and structured JSON/YAML synthesis for Root Cause Analysis (RCA), deterministic pre-deployment audit engines, AI Canvas, 70-20-10 AI Action Plan, and EU AI Act governance.
+- **Full-Stack, Financial Systems & Web App Migrations:** Designing full-stack web and desktop software in **TypeScript, React, Vite, Node.js, C# / .NET, Electron, Python, PHP, and SQL/Oracle**—covering budgeting and cash-flow engines, portfolio/ETF allocation analytics, real-time WebSocket market/system telemetry, and legacy web/data migrations.
+- **Cryptography, Blockchain & Bitcoin:** Applied cryptographic primitives (`SHA-256`, `HASH160`, `secp256k1` ECDSA/Schnorr, `Base58Check`, Merkle tree consensus verification), decentralized network resilience, and self-custody security education.
 
 ---
 
-### Selected Repositories & Systems
+### Open-Source Repositories
 
-| Project | Stack | Focus |
+| Repository | Stack | Focus |
 |---|---|---|
-| **bitcoin-cryptography-verifier** | Node.js (`node:crypto`) · ESM | Zero-dependency Bitcoin cryptographic toolkit (`HASH256`, `HASH160`, `Base58Check`, Merkle root & `secp256k1` verification) |
-| **aiops-network-rca-toolkit** | Node.js · ESM | Log sanitizer (masks IPs/MACs/SNMP/secrets), syslog-to-JSON RCA synthesizer & L2/L3 cutover validator |
-| **FamilyWealth** | React 18 · TypeScript · Vite · Node.js · Gemini AI SDK · C# | Household cash flow, debt tracking, monthly MSCI World / S&P 500 ETFs & crypto net-worth analytics |
-| **Desktop Pulse Widgets** | C# / .NET · Binance WebSocket · Coinbase/Bybit REST | Real-time `BTC/USDT` order-flow & depth circular widget + live CPU/GPU/RAM & `1.1.1.1` ping monitor |
-| **ArubaOS-CX Migration Workbench** | Node.js · Electron · Google Apps Script · C# | Automated enterprise switch staging & 10-point zero-error verification engine *(private enterprise architecture)* |
+| [**bitcoin-cryptography-verifier**](https://github.com/AlainRahal/bitcoin-cryptography-verifier) | Node.js (`node:crypto`) · ESM | Zero-dependency Bitcoin cryptography toolkit (`HASH256`, `HASH160`, `Base58Check`, Block `#100,000` Merkle root & `secp256k1` verification) |
+| [**aiops-network-rca-toolkit**](https://github.com/AlainRahal/aiops-network-rca-toolkit) | Node.js · ESM | Switch syslog sanitizer (redacts IPs/MACs/SNMP/secrets), JSON RCA synthesizer & 10-point L2/L3 cutover validator |
+| [**alainrahal.github.io**](https://github.com/AlainRahal/AlainRahal.github.io) | Semantic HTML5 · Modern CSS · JSON-LD | Official Entity Home website, systems architecture portfolio & technical writing |
 
 ---
 
