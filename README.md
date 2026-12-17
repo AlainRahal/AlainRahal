@@ -1,6 +1,6 @@
 # Alain Rahal
 
-**Network, AIOps & Field Engineer · Full-Stack & Budgeting Software Developer · Cryptography, Blockchain & Bitcoin Educator**  
+**Principal Network, AIOps & Field Engineer · Full-Stack & Quantitative Systems Developer · Applied Cryptography & Bitcoin Protocol Specialist**  
 Belgium · English & French · Work Phone: `+32 493 84 03 38`  
 [Website](https://alainrahal.github.io/) · [LinkedIn](https://www.linkedin.com/in/alain-rahal-it/) · [Projects](https://alainrahal.github.io/projects/) · [Technical Writing](https://alainrahal.github.io/articles/)
 
@@ -21,7 +21,8 @@ Belgium · English & French · Work Phone: `+32 493 84 03 38`
 |---|---|---|
 | [**bitcoin-cryptography-verifier**](https://github.com/AlainRahal/bitcoin-cryptography-verifier) | Node.js (`node:crypto`) · ESM | Zero-dependency Bitcoin cryptography toolkit (`HASH256`, `HASH160`, `Base58Check`, Block `#100,000` Merkle root & `secp256k1` verification) |
 | [**aiops-network-rca-toolkit**](https://github.com/AlainRahal/aiops-network-rca-toolkit) | Node.js · ESM | Switch syslog sanitizer (redacts IPs/MACs/SNMP/secrets), JSON RCA synthesizer & 10-point L2/L3 cutover validator |
-| [**alainrahal.github.io**](https://github.com/AlainRahal/AlainRahal.github.io) | Semantic HTML5 · Modern CSS · JSON-LD | Official Entity Home website, systems architecture portfolio & technical writing |
+| [**etf-portfolio-risk-engine**](https://github.com/AlainRahal/etf-portfolio-risk-engine) | Node.js · ESM | Educational quantitative engine for ETF compounding, TER fee drag, volatility, max drawdown & threshold rebalancing |
+| [**alainrahal.github.io**](https://github.com/AlainRahal/AlainRahal.github.io) | Semantic HTML5 · Modern CSS · JSON-LD | Official Entity Home website, systems architecture portfolio, Future Maps & technical writing |
 
 ---
 
@@ -39,4 +40,4 @@ Belgium · English & French · Work Phone: `+32 493 84 03 38`
 - [From Unstructured Field Logs to Structured JSON: Practical AIOps for Faster RCA](https://alainrahal.github.io/articles/aiops-log-synthesis-field-engineering/)
 - [Zero-Surprise Switch Migrations: A Field Engineer’s Cisco & Aruba Cutover Playbook](https://alainrahal.github.io/articles/enterprise-switch-migration-field-checklist/)
 - [Cryptography, Blockchain & Bitcoin: Hashing, Keys, and Consensus Verification](https://alainrahal.github.io/articles/cryptography-blockchain-bitcoin-fundamentals/)
-- [Bitcoin Through a Network Engineer’s Lens: Self-Custody, Verification & Common Mistakes](https://alainrahal.github.io/articles/bitcoin-self-custody-network-fundamentals/)
+- [Deterministic Bitcoin Custody Architecture: Multisig, PSBT & Full-Node Validation](https://alainrahal.github.io/articles/bitcoin-self-custody-network-fundamentals/)
