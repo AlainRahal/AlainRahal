@@ -1,14 +1,14 @@
 # Alain Rahal
 
 **Principal Network, AIOps & Field Engineer · Full-Stack & Quantitative Systems Developer · Applied Cryptography & Bitcoin Protocol Specialist**  
-Belgium · English & French · Work Phone: `+32 493 84 03 38`  
+English & French  
 [Website](https://alainrahal.github.io/) · [LinkedIn](https://www.linkedin.com/in/alain-rahal-it/) · [Projects](https://alainrahal.github.io/projects/) · [Technical Writing](https://alainrahal.github.io/articles/)
 
 ---
 
 ### Engineering & Research Focus
 
-- **Enterprise Network & Field Engineering (`99.9%` Uptime):** Cisco & Aruba L2/L3 switch migrations, IEEE 802.1Q VLAN architecture, STP/RSTP optimization, LACP EtherChannel, L3 Inter-VLAN routing, and multi-site infrastructure deployments across Belgium.
+- **Enterprise Network & Field Engineering (`99.9%` Uptime):** Cisco & Aruba L2/L3 switch migrations, IEEE 802.1Q VLAN architecture, STP/RSTP optimization, LACP EtherChannel, L3 Inter-VLAN routing, and multi-site infrastructure deployments across distributed enterprise environments.
 - **AIOps & Agentic AI (`-20%` MTTR):** LLM-driven syslog sanitization and structured JSON/YAML synthesis for Root Cause Analysis (RCA), deterministic pre-deployment audit engines, AI Canvas, 70-20-10 AI Action Plan, and EU AI Act governance.
 - **Full-Stack, Financial Systems & Web App Migrations:** Designing full-stack web and desktop software in **TypeScript, React, Vite, Node.js, C# / .NET, Electron, Python, PHP, and SQL/Oracle**—covering budgeting and cash-flow engines, portfolio/ETF allocation analytics, real-time WebSocket market/system telemetry, and legacy web/data migrations.
 - **Cryptography, Blockchain & Bitcoin:** Applied cryptographic primitives (`SHA-256`, `HASH160`, `secp256k1` ECDSA/Schnorr, `Base58Check`, Merkle tree consensus verification), decentralized network resilience, and self-custody security education.
@@ -26,12 +26,13 @@ Belgium · English & French · Work Phone: `+32 493 84 03 38`
 
 ---
 
-### Credentials & Certifications
+### Credentials & Engineering Benchmarks
 
-- **Masterclass AI – Agentic AI** (plus Parts 1–5) — *The Master Channel* (2026)
-- **IA : au-delà du chatbot** — *Google Cloud* (2025)
-- **CCNA Intermediate – Switching, VLANs & Routing** — *Packt* (2025)
-- **Informatique de Gestion** — *HELMo* · *Fédération Wallonie-Bruxelles* · *TLC*
+- **Agentic AI & Enterprise AI Architecture (6-Part Track)** — *Masterclass AI* (Agentic Systems, Generative AI, Production Rollout, AI Governance)
+- **IA : au-delà du chatbot** — *Google Cloud*
+- **CCNA Intermediate – Switching, VLANs & Routing** — *Packt*
+- **CESS Informatique de Gestion** — Applied Software & Systems Engineering Foundation
+- **Production Benchmarks:** `99.9%` Infrastructure Uptime · `-20%` Incident MTTR via AIOps JSON/YAML Synthesis · Zero-Dependency `SHA-256` / `secp256k1` Open-Source Tooling
 
 ---
 
