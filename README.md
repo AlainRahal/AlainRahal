@@ -1,28 +1,29 @@
 # Alain Rahal
 
-**Principal Network, AIOps & Field Engineer · Full-Stack & Quantitative Systems Developer · Applied Cryptography & Bitcoin Protocol Specialist**  
-English & French  
-[Website](https://alainrahal.github.io/) · [LinkedIn](https://www.linkedin.com/in/alain-rahal-it/) · [Projects](https://alainrahal.github.io/projects/) · [Technical Writing](https://alainrahal.github.io/articles/)
+**Principal Network, AIOps & Field Engineer · Full-Stack & Quantitative Systems Architect · Applied Cryptography & Cybersecurity Specialist**  
+[Website](https://alainrahal.github.io/) · [Open-Source Portfolio](https://alainrahal.github.io/projects/) · [Technical Writing](https://alainrahal.github.io/articles/) · [Vlogs & Briefings](https://alainrahal.github.io/vlogs/) · [LinkedIn](https://www.linkedin.com/in/alain-rahal-it/)
 
 ---
 
 ### Engineering & Research Focus
 
-- **Enterprise Network & Field Engineering (`99.9%` Uptime):** Cisco & Aruba L2/L3 switch migrations, IEEE 802.1Q VLAN architecture, STP/RSTP optimization, LACP EtherChannel, L3 Inter-VLAN routing, and multi-site infrastructure deployments across distributed enterprise environments.
-- **AIOps & Agentic AI (`-20%` MTTR):** LLM-driven syslog sanitization and structured JSON/YAML synthesis for Root Cause Analysis (RCA), deterministic pre-deployment audit engines, AI Canvas, 70-20-10 AI Action Plan, and EU AI Act governance.
-- **Full-Stack, Financial Systems & Web App Migrations:** Designing full-stack web and desktop software in **TypeScript, React, Vite, Node.js, C# / .NET, Electron, Python, PHP, and SQL/Oracle**—covering budgeting and cash-flow engines, portfolio/ETF allocation analytics, real-time WebSocket market/system telemetry, and legacy web/data migrations.
-- **Cryptography, Blockchain & Bitcoin:** Applied cryptographic primitives (`SHA-256`, `HASH160`, `secp256k1` ECDSA/Schnorr, `Base58Check`, Merkle tree consensus verification), decentralized network resilience, and self-custody security education.
+- **Zero-Trust Network & Field Architecture (`99.9%` Uptime):** Cisco & Aruba L2/L3 switch migrations, IEEE 802.1Q VLAN micro-segmentation, 802.1X / DAI / BPDU Guard hardening, LACP EtherChannel, L3 routing, and out-of-band resilience.
+- **AIOps & Bounded Agentic AI (`-20%` MTTR):** Upstream syslog sanitization (IP/MAC/SNMP/credential masking), deterministic JSON/YAML RCA correlation, pre-cutover 10-point validation engines, AI Canvas, and EU AI Act governance.
+- **Cybersecurity & Cryptographic Hardening:** Strict first-party Content-Security-Policy (`script-src 'self'`, `connect-src 'none'`), SHA-256 Subresource Integrity (`SRI`), firewall ACL conflict analysis, Shannon-entropy secret scanning, and zero-tracking static architecture.
+- **Full-Stack, Quantitative Systems & Web Migrations:** Modular systems in **TypeScript, React, Node.js, C# / .NET, Python, and SQL**—covering Strangler-Fig zero-downtime migrations, expand-and-contract schemas, budgeting/cash-flow models, and institutional ETF risk metrics.
+- **Applied Cryptography & Bitcoin Protocol:** `SHA-256`, `HASH256`, `HASH160`, `Base58Check`, **BIP-173 SegWit v0 (Bech32)** & **BIP-350 Taproot (Bech32m)** validation, **SPV Merkle inclusion proofs**, `secp256k1` ECDSA, and air-gapped PSBT/multisig custody architectures.
 
 ---
 
-### Open-Source Repositories
+### Open-Source Flagship Repositories
 
-| Repository | Stack | Focus |
+| Repository | Stack | Engineering Scope |
 |---|---|---|
-| [**bitcoin-cryptography-verifier**](https://github.com/AlainRahal/bitcoin-cryptography-verifier) | Node.js (`node:crypto`) · ESM | Zero-dependency Bitcoin cryptography toolkit (`HASH256`, `HASH160`, `Base58Check`, Block `#100,000` Merkle root & `secp256k1` verification) |
-| [**aiops-network-rca-toolkit**](https://github.com/AlainRahal/aiops-network-rca-toolkit) | Node.js · ESM | Switch syslog sanitizer (redacts IPs/MACs/SNMP/secrets), JSON RCA synthesizer & 10-point L2/L3 cutover validator |
-| [**etf-portfolio-risk-engine**](https://github.com/AlainRahal/etf-portfolio-risk-engine) | Node.js · ESM | Educational quantitative engine for ETF compounding, TER fee drag, volatility, max drawdown & threshold rebalancing |
-| [**alainrahal.github.io**](https://github.com/AlainRahal/AlainRahal.github.io) | Semantic HTML5 · Modern CSS · JSON-LD | Official Entity Home website, systems architecture portfolio, Future Maps & technical writing |
+| [**bitcoin-cryptography-verifier**](https://github.com/AlainRahal/bitcoin-cryptography-verifier) | Node.js (`node:crypto`) · ESM · CI | `HASH256`, `HASH160`, `Base58Check`, BIP-173/350 Bech32m, SPV Merkle proofs (`#100,000`), `secp256k1` ECDSA |
+| [**network-security-audit-engine**](https://github.com/AlainRahal/network-security-audit-engine) | Node.js · ESM · CI | CSP/HSTS/SRI posture scorer, firewall ACL shadow/risk analyzer, Shannon-entropy leak scanner, SHA-256 verifier |
+| [**aiops-network-rca-toolkit**](https://github.com/AlainRahal/aiops-network-rca-toolkit) | Node.js · ESM · CI | Syslog sanitizer, v2.0 P1–P3 JSON RCA synthesizer, Cisco/Aruba switch config hardening linter, 10-point cutover gate |
+| [**etf-portfolio-risk-engine**](https://github.com/AlainRahal/etf-portfolio-risk-engine) | Node.js · ESM · CI | Compound DCA, TER fee drag, Sortino & Calmar ratios, 95% Historical VaR, max drawdown, threshold rebalancing |
+| [**alainrahal.github.io**](https://github.com/AlainRahal/AlainRahal.github.io) | HTML5 · CSS · Strict CSP · SHA-256 SRI | Cryptographically attested Entity Home, 11 architectural guides, Mentor Vlogs & RFC 9116 `security.txt` |
 
 ---
 
@@ -32,13 +33,16 @@ English & French
 - **IA : au-delà du chatbot** — *Google Cloud*
 - **CCNA Intermediate – Switching, VLANs & Routing** — *Packt*
 - **CESS Informatique de Gestion** — Applied Software & Systems Engineering Foundation
-- **Production Benchmarks:** `99.9%` Infrastructure Uptime · `-20%` Incident MTTR via AIOps JSON/YAML Synthesis · Zero-Dependency `SHA-256` / `secp256k1` Open-Source Tooling
+- **Production Benchmarks:** `99.9%` Infrastructure Uptime · `-20%` Incident MTTR · Zero-Dependency Cryptographic & Security Verification Suites
 
 ---
 
-### Technical & Educational Writing
+### Technical Writing, Future Maps & Vlogs
 
-- [From Unstructured Field Logs to Structured JSON: Practical AIOps for Faster RCA](https://alainrahal.github.io/articles/aiops-log-synthesis-field-engineering/)
-- [Zero-Surprise Switch Migrations: A Field Engineer’s Cisco & Aruba Cutover Playbook](https://alainrahal.github.io/articles/enterprise-switch-migration-field-checklist/)
-- [Cryptography, Blockchain & Bitcoin: Hashing, Keys, and Consensus Verification](https://alainrahal.github.io/articles/cryptography-blockchain-bitcoin-fundamentals/)
+- [Post-Quantum Cryptography & Bitcoin Security: Shor’s vs. Grover’s Algorithm](https://alainrahal.github.io/articles/quantum-threats-and-bitcoin-post-quantum-security/)
+- [Future Maps (2026–2035): IT Infrastructure, Agentic AI, Networking & Blockchain](https://alainrahal.github.io/articles/future-maps-it-ai-blockchain-networking/)
+- [Zero-Trust Multi-Site Network Architecture: 802.1X, Segmentation & OOB Resilience](https://alainrahal.github.io/articles/zero-trust-network-architecture-8021x-oob/)
+- [Cryptographic Hardening for Web Systems: Strict CSP, SHA-256 SRI & RFC 9116](https://alainrahal.github.io/articles/web-application-cryptographic-hardening-sri-csp/)
+- [Threat Modeling Bounded AI Agents & AIOps Telemetry Pipelines](https://alainrahal.github.io/articles/aiops-security-threat-modeling-guardrails/)
 - [Deterministic Bitcoin Custody Architecture: Multisig, PSBT & Full-Node Validation](https://alainrahal.github.io/articles/bitcoin-self-custody-network-fundamentals/)
+- [All 11 Technical Guides & Architecture Briefings](https://alainrahal.github.io/articles/) · [Mentor Vlogs](https://alainrahal.github.io/vlogs/)
