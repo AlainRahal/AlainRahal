@@ -22,10 +22,10 @@
 | Repository | Stack | Engineering Scope |
 |---|---|---|
 | [**soul-cyber-defense-ai**](https://github.com/AlainRahal/soul-cyber-defense-ai) | Node.js · ESM · CI | **SouL Series:** Defensive prompt-injection detector, auth-anomaly triager & Zero-Trust AI auditor |
-| [**soul-ops-assistant**](https://github.com/AlainRahal/soul-ops-assistant) | Node.js · ESM · CI | **Ongoing Series (Mark I):** Privacy-first local AI router, PII masking & human-approval gates |
+| [**soul-ops-assistant**](https://github.com/AlainRahal/soul-ops-assistant) | Node.js · ESM · CI | **Ongoing Series (Mark II):** Zero-Trust local AI router, ITIL v4 KEDB lookup & HITL approval gates |
 | [**switch-remote-config-lab**](https://github.com/AlainRahal/switch-remote-config-lab) | Node.js · ESM · CI | Sample starter: Cisco/Aruba remote & LAN switch port builder, SSHv2/OOB guard & rollback |
 | [**budget-cashflow-starter**](https://github.com/AlainRahal/budget-cashflow-starter) | Node.js · ESM · CI | Sample starter: Modular 50/30/20 allocation, emergency runway & category cash-flow engine |
-| [**itil-incident-kedb-engine**](https://github.com/AlainRahal/itil-incident-kedb-engine) | Node.js · ESM · CI | ITIL v4 `P1`–`P4` SLA matrix, KEDB symptom matcher, and plain-language stakeholder update generator |
+| [**itil-incident-kedb-engine**](https://github.com/AlainRahal/itil-incident-kedb-engine) | Node.js · ESM · CI | ITIL v4 `P1`–`P4` SLA matrix, KEDB symptom matcher & ISO/IEC 20000 executive incident briefs |
 | [**bitcoin-cryptography-verifier**](https://github.com/AlainRahal/bitcoin-cryptography-verifier) | Node.js (`node:crypto`) · ESM · CI | `HASH256`, `HASH160`, `Base58Check`, BIP-173/350 Bech32m, SPV Merkle proofs (`#100,000`), `secp256k1` ECDSA |
 | [**network-security-audit-engine**](https://github.com/AlainRahal/network-security-audit-engine) | Node.js · ESM · CI | CSP/HSTS/SRI posture scorer, firewall ACL shadow/risk analyzer, Shannon-entropy leak scanner, SHA-256 verifier |
 | [**aiops-network-rca-toolkit**](https://github.com/AlainRahal/aiops-network-rca-toolkit) | Node.js · ESM · CI | Syslog sanitizer, v2.0 P1–P3 JSON RCA synthesizer, Cisco/Aruba switch config hardening linter, 10-point cutover gate |
