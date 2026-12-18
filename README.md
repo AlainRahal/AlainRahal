@@ -19,6 +19,7 @@
 
 | Repository | Stack | Engineering Scope |
 |---|---|---|
+| [**itil-incident-kedb-engine**](https://github.com/AlainRahal/itil-incident-kedb-engine) | Node.js · ESM · CI | ITIL v4 `P1`–`P4` SLA matrix, KEDB symptom matcher, and plain-language stakeholder update generator |
 | [**bitcoin-cryptography-verifier**](https://github.com/AlainRahal/bitcoin-cryptography-verifier) | Node.js (`node:crypto`) · ESM · CI | `HASH256`, `HASH160`, `Base58Check`, BIP-173/350 Bech32m, SPV Merkle proofs (`#100,000`), `secp256k1` ECDSA |
 | [**network-security-audit-engine**](https://github.com/AlainRahal/network-security-audit-engine) | Node.js · ESM · CI | CSP/HSTS/SRI posture scorer, firewall ACL shadow/risk analyzer, Shannon-entropy leak scanner, SHA-256 verifier |
 | [**aiops-network-rca-toolkit**](https://github.com/AlainRahal/aiops-network-rca-toolkit) | Node.js · ESM · CI | Syslog sanitizer, v2.0 P1–P3 JSON RCA synthesizer, Cisco/Aruba switch config hardening linter, 10-point cutover gate |
