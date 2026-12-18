@@ -21,7 +21,8 @@
 
 | Repository | Stack | Engineering Scope |
 |---|---|---|
-| [**alain-ops-assistant**](https://github.com/AlainRahal/alain-ops-assistant) | Node.js · ESM · CI | **Ongoing Series (Mark I):** Privacy-first local AI router, PII masking & human-approval gates |
+| [**soul-cyber-defense-ai**](https://github.com/AlainRahal/soul-cyber-defense-ai) | Node.js · ESM · CI | **SouL Series:** Defensive prompt-injection detector, auth-anomaly triager & Zero-Trust AI auditor |
+| [**soul-ops-assistant**](https://github.com/AlainRahal/soul-ops-assistant) | Node.js · ESM · CI | **Ongoing Series (Mark I):** Privacy-first local AI router, PII masking & human-approval gates |
 | [**switch-remote-config-lab**](https://github.com/AlainRahal/switch-remote-config-lab) | Node.js · ESM · CI | Sample starter: Cisco/Aruba remote & LAN switch port builder, SSHv2/OOB guard & rollback |
 | [**budget-cashflow-starter**](https://github.com/AlainRahal/budget-cashflow-starter) | Node.js · ESM · CI | Sample starter: Modular 50/30/20 allocation, emergency runway & category cash-flow engine |
 | [**itil-incident-kedb-engine**](https://github.com/AlainRahal/itil-incident-kedb-engine) | Node.js · ESM · CI | ITIL v4 `P1`–`P4` SLA matrix, KEDB symptom matcher, and plain-language stakeholder update generator |
