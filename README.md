@@ -21,6 +21,7 @@
 
 | Repository | Stack | Engineering Scope |
 |---|---|---|
+| [**soul-engineering-skills**](https://github.com/AlainRahal/soul-engineering-skills) | Node.js · ESM · CI | **Agent Skills:** Composable `SKILL.md` playbooks for ITIL v4, Zero-Trust Cisco/Aruba, NIST AI & Bitcoin |
 | [**soul-cyber-defense-ai**](https://github.com/AlainRahal/soul-cyber-defense-ai) | Node.js · ESM · CI | **SouL Series:** Defensive prompt-injection detector, auth-anomaly triager & Zero-Trust AI auditor |
 | [**soul-ops-assistant**](https://github.com/AlainRahal/soul-ops-assistant) | Node.js · ESM · CI | **Ongoing Series (Mark II):** Zero-Trust local AI router, ITIL v4 KEDB lookup & HITL approval gates |
 | [**switch-remote-config-lab**](https://github.com/AlainRahal/switch-remote-config-lab) | Node.js · ESM · CI | Sample starter: Cisco/Aruba remote & LAN switch port builder, SSHv2/OOB guard & rollback |
