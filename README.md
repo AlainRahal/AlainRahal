@@ -15,10 +15,14 @@
 
 ---
 
-### Open-Source Flagship Repositories
+### Open-Source Flagship & Sample Starter Repositories
+
+> All starter repositories are MIT-licensed **open-source foundations**—fork, inspect the passing test suites, and build your own applications on top.
 
 | Repository | Stack | Engineering Scope |
 |---|---|---|
+| [**switch-remote-config-lab**](https://github.com/AlainRahal/switch-remote-config-lab) | Node.js · ESM · CI | Sample starter: Cisco/Aruba remote & LAN switch port builder, SSHv2/OOB guard & rollback |
+| [**budget-cashflow-starter**](https://github.com/AlainRahal/budget-cashflow-starter) | Node.js · ESM · CI | Sample starter: Modular 50/30/20 allocation, emergency runway & category cash-flow engine |
 | [**itil-incident-kedb-engine**](https://github.com/AlainRahal/itil-incident-kedb-engine) | Node.js · ESM · CI | ITIL v4 `P1`–`P4` SLA matrix, KEDB symptom matcher, and plain-language stakeholder update generator |
 | [**bitcoin-cryptography-verifier**](https://github.com/AlainRahal/bitcoin-cryptography-verifier) | Node.js (`node:crypto`) · ESM · CI | `HASH256`, `HASH160`, `Base58Check`, BIP-173/350 Bech32m, SPV Merkle proofs (`#100,000`), `secp256k1` ECDSA |
 | [**network-security-audit-engine**](https://github.com/AlainRahal/network-security-audit-engine) | Node.js · ESM · CI | CSP/HSTS/SRI posture scorer, firewall ACL shadow/risk analyzer, Shannon-entropy leak scanner, SHA-256 verifier |
