@@ -32,7 +32,6 @@ My day-to-day background is hands-on **network and field engineering** (Cisco IO
 | [**itil-incident-kedb-engine**](https://github.com/AlainRahal/itil-incident-kedb-engine) | Node.js · ESM · CI | ITIL v4 `P1`–`P4` SLA matrix, KEDB symptom matcher & ISO/IEC 20000 executive incident briefs |
 | [**network-security-audit-engine**](https://github.com/AlainRahal/network-security-audit-engine) | Node.js · ESM · CI | CSP/HSTS/SRI posture scorer, firewall ACL shadow/risk analyzer, Shannon-entropy leak scanner, SHA-256 verifier |
 | [**bitcoin-cryptography-verifier**](https://github.com/AlainRahal/bitcoin-cryptography-verifier) | Node.js (`node:crypto`) · ESM · CI | `HASH256`, `HASH160`, constant-time `Base58Check`, BIP-173/350 Bech32m, SPV Merkle proofs (`#100,000`), `secp256k1` ECDSA |
-| [**budget-cashflow-starter**](https://github.com/AlainRahal/budget-cashflow-starter) | Node.js · ESM · CI | Sample starter: Modular 50/30/20 allocation, emergency runway & category cash-flow engine |
 | [**etf-portfolio-risk-engine**](https://github.com/AlainRahal/etf-portfolio-risk-engine) | Node.js · ESM · CI | Compound DCA, TER fee drag, Sortino & Calmar ratios, 95% Historical VaR, max drawdown, threshold rebalancing |
 | [**alainrahal.github.io**](https://github.com/AlainRahal/AlainRahal.github.io) | HTML5 · CSS · Strict CSP · SHA-256 SRI | Cryptographically attested Entity Home, 14 technical guides, 10 ITIL v4 runbooks & `llms.txt` |
 
